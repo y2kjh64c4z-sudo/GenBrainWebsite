@@ -1,0 +1,634 @@
+{
+  "name": "精进APP演示网站",
+  "archivedAt": "2026-11-18T22:55:52.575862+08:00",
+  "entry": "index.html",
+  "format": "static-website",
+  "source": {
+    "path": "设计稿/视觉对照-炭黑柔光-V0.1/index.html",
+    "bytes": 25919,
+    "sha256": "db4c9ab2cccc9af2003c98af54bea3f0badd40aea7f15d7e891aecd85711c3ae"
+  },
+  "adaptation": [
+    {
+      "reason": "保留定稿内实际存在的旧入口本机数据读取",
+      "field": "jj-unified-config.legacy",
+      "value": [
+        "chengshi.html"
+      ]
+    },
+    {
+      "reason": "保留最新成事动效，只移除确认删除的页脚说明",
+      "field": "startup-assets/chengshi.js"
+    },
+    {
+      "reason": "普通 HTTP 与 HTTPS 均可读取旧入口本机数据，使用 128 位随机值校验 iframe 消息",
+      "field": "index.html readLegacy nonce"
+    },
+    {
+      "reason": "首次打开精进时默认使用「生长」，按原有优先级读取已保存的主题",
+      "field": "startup-assets/jingjin.js theme default"
+    }
+  ],
+  "externalAssets": [
+    {
+      "path": "app-film/精进APP.mp4",
+      "source": "设计稿/app-film/精进APP.mp4",
+      "sha256": "59fbaa8e7e0ab8bfe9c7b6186d52946e09c5080d705d680128b0c27a9e1f4470"
+    },
+    {
+      "path": "app-film/poster.jpg",
+      "source": "设计稿/app-film/poster.jpg",
+      "sha256": "af195a2d5af0f7a87c06920e3e934050e4940802b959b6c3c0dc47d3e609ea6c"
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3810,
+      "sha256": "0dc21436f4a04d8fadb932d288728e0cbcf75c8e6bfa49a3bcefc6385d38979f"
+    },
+    {
+      "path": "app-film/poster.jpg",
+      "bytes": 128140,
+      "sha256": "af195a2d5af0f7a87c06920e3e934050e4940802b959b6c3c0dc47d3e609ea6c"
+    },
+    {
+      "path": "app-film/精进APP.mp4",
+      "bytes": 86522367,
+      "sha256": "59fbaa8e7e0ab8bfe9c7b6186d52946e09c5080d705d680128b0c27a9e1f4470"
+    },
+    {
+      "path": "chengshi.html",
+      "bytes": 1981,
+      "sha256": "bb3ad5ccf57e8905882ea50c35615e052a1403932c67155844e7117ed40f49af"
+    },
+    {
+      "path": "index.html",
+      "bytes": 26438,
+      "sha256": "0062b3e8d9190094a88fd9930eab0e0046044598aa0140aa51fabf3bd18eac82"
+    },
+    {
+      "path": "startup-assets/chengshi.js",
+      "bytes": 18444851,
+      "sha256": "3751618fd0ef396f6fec87d3230873c1871bfb7a6622f262d257a489070ac26f"
+    },
+    {
+      "path": "startup-assets/jingjin.js",
+      "bytes": 30600694,
+      "sha256": "858d12e7a253876e371afab3eb44636ebfcba676cc40730438ec9589664d5bcc"
+    },
+    {
+      "path": "startup-assets/on-demand/07f899a1aee98e23ff17.jpg",
+      "bytes": 83393,
+      "sha256": "07f899a1aee98e23ff17d82d367aa02bf85a66bf036d4a1d87bb34f94c634bc7"
+    },
+    {
+      "path": "startup-assets/on-demand/0c15bf347783958870dc.webp",
+      "bytes": 36396,
+      "sha256": "0c15bf347783958870dcfdda891811f9162e88c1ae276e87ef8a6e130da95dde"
+    },
+    {
+      "path": "startup-assets/on-demand/0c56f334c4c1d9e903d8.ogg",
+      "bytes": 7266,
+      "sha256": "0c56f334c4c1d9e903d81563d43c48d8e3b44a43a04d0bc0c3d0ad0d5702bad8"
+    },
+    {
+      "path": "startup-assets/on-demand/1b3d38ad5aef674d838e.webp",
+      "bytes": 32272,
+      "sha256": "1b3d38ad5aef674d838ef5c20a0f2865ba786c607b8d28e08a18b95558f8e07a"
+    },
+    {
+      "path": "startup-assets/on-demand/1e82e03e60efa1cd4a7f.jpg",
+      "bytes": 139639,
+      "sha256": "1e82e03e60efa1cd4a7f547e118d246a17b57283aea99ef5b8f246db1ae7d5e9"
+    },
+    {
+      "path": "startup-assets/on-demand/21ff4bf1c56d1719a428.ogg",
+      "bytes": 7667,
+      "sha256": "21ff4bf1c56d1719a4287db7b987a43f5bdce1a8ade5f8f54bcbb104551ffcfc"
+    },
+    {
+      "path": "startup-assets/on-demand/2299e0c3d8e39a63f970.webp",
+      "bytes": 329354,
+      "sha256": "2299e0c3d8e39a63f970f59e0ecf0b321e04314d4a83650c164df555355921eb"
+    },
+    {
+      "path": "startup-assets/on-demand/240bc5da95cbfee3a3f8.webp",
+      "bytes": 3574,
+      "sha256": "240bc5da95cbfee3a3f8ed7a236fc86d9bb3ab976a324ed5d7379c1831ea99dc"
+    },
+    {
+      "path": "startup-assets/on-demand/27a69c452dd1fb262789.ogg",
+      "bytes": 7546,
+      "sha256": "27a69c452dd1fb262789603a26e4ff2057f071448998b75f9ec94ffe5bd35e37"
+    },
+    {
+      "path": "startup-assets/on-demand/2a1c316dcb7eed1abbae.ogg",
+      "bytes": 9457,
+      "sha256": "2a1c316dcb7eed1abbaeea5fecfbcf926602fb1f3435bec6dbafc26fb6184012"
+    },
+    {
+      "path": "startup-assets/on-demand/2ee55749af9d3f578484.ogg",
+      "bytes": 8378,
+      "sha256": "2ee55749af9d3f578484805e38d98f9e00e4e0030ee79faa8a45ed24f094ce52"
+    },
+    {
+      "path": "startup-assets/on-demand/317cacb151af540f1025.ogg",
+      "bytes": 5573,
+      "sha256": "317cacb151af540f102584685d20c56ff3696063be9d6c41a135c5e10bdc05a9"
+    },
+    {
+      "path": "startup-assets/on-demand/3381932adef0630ad1f5.webp",
+      "bytes": 46452,
+      "sha256": "3381932adef0630ad1f5c910060ac012dc02a757b9410d165c267eb2275af63d"
+    },
+    {
+      "path": "startup-assets/on-demand/37f84f49e1c9155c304f.ogg",
+      "bytes": 9549,
+      "sha256": "37f84f49e1c9155c304f3a88bba16563111c663899bd3048411160197497320c"
+    },
+    {
+      "path": "startup-assets/on-demand/3d5eebe020111152e59a.ogg",
+      "bytes": 8112,
+      "sha256": "3d5eebe020111152e59a0176a62f2f9a4b17a18507ca7dd8ef5e05f82f3ba0de"
+    },
+    {
+      "path": "startup-assets/on-demand/3eec31343b5c1de296f6.webp",
+      "bytes": 244254,
+      "sha256": "3eec31343b5c1de296f6c6e2428ef85909baebf966c3e93c29d47b665aa1c34b"
+    },
+    {
+      "path": "startup-assets/on-demand/4bea1372898763b70afe.mp3",
+      "bytes": 24480,
+      "sha256": "4bea1372898763b70afe641a207fa10863cf3d0c20acd3cbc54b9a7bf5ba9d32"
+    },
+    {
+      "path": "startup-assets/on-demand/4c76270aa7e791fa4b0e.ogg",
+      "bytes": 2443,
+      "sha256": "4c76270aa7e791fa4b0e35d46bc31ba01acb9dcc86738641ddfb0498e0f0e4ae"
+    },
+    {
+      "path": "startup-assets/on-demand/4c944f1f3d3065433e21.ogg",
+      "bytes": 5916,
+      "sha256": "4c944f1f3d3065433e21c2009d11ec17987495132d6568c0e9097a7400ef1a96"
+    },
+    {
+      "path": "startup-assets/on-demand/4ec6750fae5cbedfaeb7.webp",
+      "bytes": 40442,
+      "sha256": "4ec6750fae5cbedfaeb78a0a8d3e99554543811258cb6edf8fef69ea331a5bff"
+    },
+    {
+      "path": "startup-assets/on-demand/51ebee59fb1b2aa549b4.jpg",
+      "bytes": 66316,
+      "sha256": "51ebee59fb1b2aa549b424ae682e91697d811b032475779884d42e14cb1a8b72"
+    },
+    {
+      "path": "startup-assets/on-demand/53112afe3ef563487f59.webp",
+      "bytes": 497470,
+      "sha256": "53112afe3ef563487f5965d8a8b16455baf9da33224d6670ea9b03b2ed7a7be7"
+    },
+    {
+      "path": "startup-assets/on-demand/57b215b20a88013c5134.ogg",
+      "bytes": 9353,
+      "sha256": "57b215b20a88013c5134682723b619c257198f51df94786e096d25da55c31339"
+    },
+    {
+      "path": "startup-assets/on-demand/57cb1175e5012e6f3381.webp",
+      "bytes": 3450,
+      "sha256": "57cb1175e5012e6f338183a343ddc0bf696b8bec8cbe2a6d7fd4d8e16f1b51c7"
+    },
+    {
+      "path": "startup-assets/on-demand/5a64baaed528c2095dd1.webp",
+      "bytes": 3972,
+      "sha256": "5a64baaed528c2095dd1d3b9e03cbae20545f67e5b8300dc61dc96a7fc753d29"
+    },
+    {
+      "path": "startup-assets/on-demand/5b357de2d8e1ee098ede.ogg",
+      "bytes": 10512,
+      "sha256": "5b357de2d8e1ee098ede0bb44c32f8eaa23f4fb90ae99274559811a7659b2bd3"
+    },
+    {
+      "path": "startup-assets/on-demand/5b6c24035ade07fdaf9c.ogg",
+      "bytes": 7566,
+      "sha256": "5b6c24035ade07fdaf9c09f080561d7c68652a5c77462f690cfb181081b7debc"
+    },
+    {
+      "path": "startup-assets/on-demand/5b75cd0f3c7f68f00f6d.ogg",
+      "bytes": 11101,
+      "sha256": "5b75cd0f3c7f68f00f6daf8f7a1f907803e8661a4e32d7ac75ba88d199d876ce"
+    },
+    {
+      "path": "startup-assets/on-demand/5d20416e3ac03dacf56c.webp",
+      "bytes": 5214,
+      "sha256": "5d20416e3ac03dacf56cdc363f9bcadf40c9948d0c8db8354f806938eb5b36f9"
+    },
+    {
+      "path": "startup-assets/on-demand/6680232733abc53448f7.ogg",
+      "bytes": 7502,
+      "sha256": "6680232733abc53448f77204db5944985f45ded5c91dd2ea398b1c97ec677466"
+    },
+    {
+      "path": "startup-assets/on-demand/6a291d0899e5b4090490.webp",
+      "bytes": 430830,
+      "sha256": "6a291d0899e5b4090490869b7761f9d0f00fe26265f1909a09380ea7607195ae"
+    },
+    {
+      "path": "startup-assets/on-demand/737c660e15b2a1165024.webp",
+      "bytes": 250814,
+      "sha256": "737c660e15b2a11650248d3594a0c77277d07ad60bfe38e73e1b68cf8b91b268"
+    },
+    {
+      "path": "startup-assets/on-demand/7caddd9a5a6fd50acad9.webp",
+      "bytes": 30396,
+      "sha256": "7caddd9a5a6fd50acad945a3beb68b833c7b479d763cfbed19798b5b70faa236"
+    },
+    {
+      "path": "startup-assets/on-demand/7d064f68ec870af66d6a.ogg",
+      "bytes": 10328,
+      "sha256": "7d064f68ec870af66d6a25a1980f70d5cd9a0d0a11dae6d7162bc9a1ae711202"
+    },
+    {
+      "path": "startup-assets/on-demand/91ea2f5189019ea0aefb.webp",
+      "bytes": 503806,
+      "sha256": "91ea2f5189019ea0aefb16895111e84787e05ea097a609d75c3bd93faab72a34"
+    },
+    {
+      "path": "startup-assets/on-demand/9d21acf5855e81d0e5d9.webp",
+      "bytes": 14544,
+      "sha256": "9d21acf5855e81d0e5d91062c38016f47ba7cf7938e039bcb91d3a58ff1faef2"
+    },
+    {
+      "path": "startup-assets/on-demand/9f6782e665c87a158e8b.webp",
+      "bytes": 120702,
+      "sha256": "9f6782e665c87a158e8bb858a2476b7f768b3b8c4492371da7d3b25cef626a69"
+    },
+    {
+      "path": "startup-assets/on-demand/a3cab5ca7982b92873c5.ogg",
+      "bytes": 3289,
+      "sha256": "a3cab5ca7982b92873c5102afcea8fdf63a9c0e1a409a08ba0427b3c4881b2b9"
+    },
+    {
+      "path": "startup-assets/on-demand/a70543116615bea279d3.ogg",
+      "bytes": 9155,
+      "sha256": "a70543116615bea279d36b748731533b2bd016b870abd9490a44aa669a27acc5"
+    },
+    {
+      "path": "startup-assets/on-demand/a75d7a2db1d98533058b.mp3",
+      "bytes": 4851,
+      "sha256": "a75d7a2db1d98533058b89ce41f405b1d0f1eeedd3abc1338edd0d2870760bf3"
+    },
+    {
+      "path": "startup-assets/on-demand/a8e3a5de74039b31fba1.svg",
+      "bytes": 34552,
+      "sha256": "a8e3a5de74039b31fba128634f77c567bf80cefff8f8c06b05cb9be81643262c"
+    },
+    {
+      "path": "startup-assets/on-demand/a947a864d6885b5f4fdf.jpg",
+      "bytes": 114997,
+      "sha256": "a947a864d6885b5f4fdfa7d9b6962ab9f83830341a30aec398a970ba35d2cf3a"
+    },
+    {
+      "path": "startup-assets/on-demand/aecef10d6bedfa7c9040.ogg",
+      "bytes": 7014,
+      "sha256": "aecef10d6bedfa7c90408a893e3f6f45f5535508ee4603b2dd537b38729585a5"
+    },
+    {
+      "path": "startup-assets/on-demand/af8e00bc8b6c4674621c.svg",
+      "bytes": 34053,
+      "sha256": "af8e00bc8b6c4674621cc0c1ea26b5aca78fa2579a34b9e8928f387e450ebe44"
+    },
+    {
+      "path": "startup-assets/on-demand/b15e41854d933608aa75.jpg",
+      "bytes": 48276,
+      "sha256": "b15e41854d933608aa75cb121115845333ae582d4b433e4bd4f8779c2abe5320"
+    },
+    {
+      "path": "startup-assets/on-demand/b361f5758c4639c952aa.mp3",
+      "bytes": 25668,
+      "sha256": "b361f5758c4639c952aa2ef7600bc372a40e8d65643f7529752103582e38cafa"
+    },
+    {
+      "path": "startup-assets/on-demand/b4071e120c21827abb13.webp",
+      "bytes": 33796,
+      "sha256": "b4071e120c21827abb1315a74e4bf5a56dea1bd377eabbdaf4465a71f8d18833"
+    },
+    {
+      "path": "startup-assets/on-demand/b5b805134dfd179c02c6.webp",
+      "bytes": 48548,
+      "sha256": "b5b805134dfd179c02c669de9722e879ee26b326696f3ac02a43a86dede4f875"
+    },
+    {
+      "path": "startup-assets/on-demand/b7f6fe6e240b1c63d319.ogg",
+      "bytes": 12021,
+      "sha256": "b7f6fe6e240b1c63d3193409c8a196ce2dbb8d638dc5add82d925320604c844b"
+    },
+    {
+      "path": "startup-assets/on-demand/b8d75a15102810d74262.ogg",
+      "bytes": 3601,
+      "sha256": "b8d75a15102810d742620e6445da6f33b71e0928ad3ff217ba789013f7639f33"
+    },
+    {
+      "path": "startup-assets/on-demand/ba598da7139feaf5b3f6.webp",
+      "bytes": 43422,
+      "sha256": "ba598da7139feaf5b3f6b246face43cc016e2145714fd003317851b8a482707b"
+    },
+    {
+      "path": "startup-assets/on-demand/bd53bd4139ad14841935.webp",
+      "bytes": 151852,
+      "sha256": "bd53bd4139ad14841935a68d7bc65f7f365d721b0ff6f10167b30c2894d9b5ac"
+    },
+    {
+      "path": "startup-assets/on-demand/bd6e9638a07a6c70c94f.webp",
+      "bytes": 177230,
+      "sha256": "bd6e9638a07a6c70c94f97f7e554ddd076d885e5266cccfebb82ad2d1715d051"
+    },
+    {
+      "path": "startup-assets/on-demand/c47eccf94903e51be4f7.jpg",
+      "bytes": 110994,
+      "sha256": "c47eccf94903e51be4f7bbe7810a4c12601b400b600d38415f0c2238ad1217de"
+    },
+    {
+      "path": "startup-assets/on-demand/c8cb1db2f26a8d158fa2.webp",
+      "bytes": 49308,
+      "sha256": "c8cb1db2f26a8d158fa22252609e5dbad18c95ebb4638f6445bc9e3d42d195a1"
+    },
+    {
+      "path": "startup-assets/on-demand/c99f28cad23d05ca6431.ogg",
+      "bytes": 10299,
+      "sha256": "c99f28cad23d05ca6431dab4fdaf21469356cc3cc90c05275281c241ec5c2e79"
+    },
+    {
+      "path": "startup-assets/on-demand/chengshi-e6657d4952293f938613.js",
+      "bytes": 282479,
+      "sha256": "e6657d4952293f938613786934d548fa0db62a144a4e20dbf20c1f13e5d5bef1"
+    },
+    {
+      "path": "startup-assets/on-demand/d1ce51c999c60ebc3b7a.mp3",
+      "bytes": 26820,
+      "sha256": "d1ce51c999c60ebc3b7ab0f74fece58b89ff888441e53461d4e689ead6dc37d4"
+    },
+    {
+      "path": "startup-assets/on-demand/d3ad7833b93b4f2610c3.webp",
+      "bytes": 4686,
+      "sha256": "d3ad7833b93b4f2610c3194e887f4cea5bc1be02893a35d0caafb2843b689810"
+    },
+    {
+      "path": "startup-assets/on-demand/dac7b08b8f8b0636ed6a.ogg",
+      "bytes": 8456,
+      "sha256": "dac7b08b8f8b0636ed6a8effd05e91d92d31d64ae16ddfb5815ae12d5ca0d013"
+    },
+    {
+      "path": "startup-assets/on-demand/e02b976974350c96d20a.ogg",
+      "bytes": 7169,
+      "sha256": "e02b976974350c96d20a0681588b7b091566b1c9111b03d54f29271b773e8112"
+    },
+    {
+      "path": "startup-assets/on-demand/e5e0d4ccf3c24abced02.ogg",
+      "bytes": 2489,
+      "sha256": "e5e0d4ccf3c24abced02cf7b77416246a430b5235878ccbdbb6fe3ef422ecb9a"
+    },
+    {
+      "path": "startup-assets/on-demand/f604d65d0f11243a0eca.webp",
+      "bytes": 21896,
+      "sha256": "f604d65d0f11243a0ecaaba1601840f13ccc793422bf15684fc0cf2576bda8e5"
+    },
+    {
+      "path": "startup-assets/on-demand/f91435f4da6ce00ed3e5.webp",
+      "bytes": 39620,
+      "sha256": "f91435f4da6ce00ed3e5703579ccb4cc6bc2fd48b32fabddfe7ef63e5d1647db"
+    },
+    {
+      "path": "startup-assets/on-demand/ffaed1e4e6080803cc04.ogg",
+      "bytes": 9103,
+      "sha256": "ffaed1e4e6080803cc04215895fbd30b024b141df5f41473b8e3869f2eb9a7f6"
+    },
+    {
+      "path": "startup-assets/on-demand/jingjin-838fd5aab57b4af35af9.js",
+      "bytes": 267122,
+      "sha256": "838fd5aab57b4af35af901c337fce1a6ca48aefe0c7880d0eb1433295eea037a"
+    },
+    {
+      "path": "startup-assets/on-demand/jingjin-96811263bfba86081f04.js",
+      "bytes": 267078,
+      "sha256": "96811263bfba86081f04cbb8fab94819f392fb237a7347060a460258b44429b7"
+    },
+    {
+      "path": "startup-assets/on-demand/jingjin-8dd31daf8df8de8ff03e.js",
+      "bytes": 267070,
+      "sha256": "8dd31daf8df8de8ff03e81125a509da5ad91777ff07782c6ba25c0f243d7646c"
+    },
+    {
+      "path": "startup-assets/on-demand/chengshi-fb8cab24ca98b7702f4f.js",
+      "bytes": 282475,
+      "sha256": "fb8cab24ca98b7702f4fe44e1f9782a32daca1ccda74981d47ac5c6ce4f0d387"
+    },
+    {
+      "path": "startup-assets/on-demand/jingjin-1f5024e0df4b63b54484.js",
+      "bytes": 267310,
+      "sha256": "1f5024e0df4b63b544847e546d45b981a63d4cda73e0a6f3404357a82d629b34"
+    },
+    {
+      "path": "startup-assets/on-demand/jingjin-dec820580461cd72500e.js",
+      "bytes": 267322,
+      "sha256": "dec820580461cd72500ed60884b100a45e5d77e25ef55e988e75db7aa1636f65"
+    },
+    {
+      "path": "startup-assets/on-demand/jingjin-2070534c9d597494cff1.js",
+      "bytes": 267870,
+      "sha256": "2070534c9d597494cff1b15c70426786ad1aebfd31b4c0bf71d6960a23e83043"
+    },
+    {
+      "path": "startup-assets/on-demand/chengshi-a36be506d904dd35a486.js",
+      "bytes": 283003,
+      "sha256": "a36be506d904dd35a486577a78e5fd561801de55883b5e6e7aa167d0f23e08cb"
+    },
+    {
+      "path": "startup-assets/on-demand/jingjin-fb946974838508d89c1c.js",
+      "bytes": 267874,
+      "sha256": "fb946974838508d89c1ccc7ab48a01b11f7261152209caff169682362d922df1"
+    },
+    {
+      "path": "startup-assets/on-demand/chengshi-421030310364985127d1.js",
+      "bytes": 283011,
+      "sha256": "421030310364985127d17ed986b28f83757f062311b2e5044e32e5f7d01bdabe"
+    },
+    {
+      "path": "favicon-mono-52fb431e8b.svg",
+      "bytes": 29406,
+      "sha256": "52fb431e8b245112de9e70ec65035792d36a51110c284ce4aa15678483353ed8"
+    }
+  ],
+  "verification": {
+    "scope": "同步后按需启动、旧记录迁移及资源完整性检查",
+    "productionChengshiChangesPreserved": true,
+    "mainViewDiffLimitedToApprovedCssAndFooter": true,
+    "videoAssetsUnchanged": true,
+    "nativeFileStartup": [
+      {
+        "legacyReaderAvailable": true,
+        "profile": "jingjin",
+        "stages": 6,
+        "startupMs": 978
+      },
+      {
+        "legacyReaderAvailable": true,
+        "profile": "chengshi",
+        "stages": 5,
+        "startupMs": 469
+      }
+    ],
+    "sharedDataAndReloadChecksPassed": true,
+    "existingLegacyMigrationPassed": true,
+    "assetAndStorageFailureChecksPassed": true,
+    "themeMenuSelectionAndClosePassed": true,
+    "browserTitle": "精进 | 一个陪你持续精进的APP",
+    "browserTitleConsistentAcrossHostAndBothViews": true
+  },
+  "updatedAt": "2026-11-19T19:49:41.411107+08:00",
+  "revision": {
+    "name": "蓝黑视觉、轻量菜单及按需启动正式同步",
+    "archive": "设计稿/历史存档/蓝黑对照稿同步定稿前-20261119-194941",
+    "scope": "仅合入确认调整，保留定稿中较新的成事动效与真实旧入口读取"
+  },
+  "previousRevisions": [
+    {
+      "name": "品牌文案精修",
+      "archive": "设计稿/历史存档/网站品牌文案精修前-20261118-234712",
+      "scope": "6处产品说明、转为文字成组、未来段首句"
+    },
+    {
+      "name": "书签图标、底部排版及首页影片入口名称",
+      "archive": "设计稿/历史存档/书签按钮排版调整前-20261119-002010",
+      "scope": "关闭与操作图标统一、底部操作区、正文与收藏滚动、品牌概念宣传片名称"
+    },
+    {
+      "name": "主题入口位置",
+      "archive": "设计稿/历史存档/主题入口位置同步前-20261119",
+      "scope": "此刻的心锚同排右侧，与标签文字底部对齐"
+    },
+    {
+      "name": "补齐主题光照说明上移",
+      "archive": "设计稿/历史存档/主题光照说明位置同步前-20261119",
+      "scope": "仅将gd-caption从底部移到画面上方8px"
+    },
+    {
+      "name": "主题光照说明置于图片左上角",
+      "scope": "gd-caption左对齐，上左边距12px，减弱文字阴影"
+    },
+    {
+      "name": "精进与成事主心锚切换",
+      "scope": "精进保留现有内容，复刻成事五阶段及独立数据；切换恢复各自演示状态"
+    },
+    {
+      "name": "固定精进品牌与成事单主题",
+      "scope": "品牌保持精进；成事说明优化；唯一主题成势"
+    },
+    {
+      "name": "五阶段势态文案与执力动态主题",
+      "scope": "梳理五阶段心锚、书签与抽象图；新增同一人绳球连续运动主题，支持播放暂停与减弱动态"
+    },
+    {
+      "name": "补齐星轨伙伴与累计环",
+      "scope": "完整第72天示例、原星轨伙伴互动与手机/手表累计环；同天换心锚保持伙伴与微光状态"
+    },
+    {
+      "name": "统一入口共用本机数据",
+      "scope": "记录、收藏、练习天数与历程共用，心锚主题及成事阶段独立；原入口兼容迁移"
+    },
+    {
+      "name": "成事主题收进中心圆",
+      "scope": "两主题主图宽度由74%调整到38%；保留星轨、伙伴和原运动轨迹"
+    },
+    {
+      "name": "成事圆心主体饱满比例",
+      "scope": "主图38%调整至46%，约放大21%；边界限制在彩色进度圆内，保留主体完整"
+    },
+    {
+      "name": "执力整体动态围绕人体",
+      "scope": "人体居中、球绕人体前后环行；以球的摆幅、速度、轨迹与稳定程度呈现五种势态，真实历史尾迹分层"
+    },
+    {
+      "name": "执力低位积聚与高位维持",
+      "scope": "球始终绕人，低位零速启动；聚势低位形成、乘势抬升、稳势回落补力、成势持续微力维持；复用原说明与施力微光"
+    },
+    {
+      "name": "执力正面人物",
+      "scope": "固定正面头部、双肩与双腿，正面水平轨道；保留高度及施力动态"
+    },
+    {
+      "name": "执力持绳连续与补力可读性",
+      "scope": "右侧前景肩肘手连续接力、绳按深度连续分段；加大稳势回落并压浅绕圈起伏，加强补力先于恢复的线索"
+    },
+    {
+      "name": "执力逐阶段点击自动播放",
+      "scope": "点击阶段／主题菜单进入执力即播对应独立示范，重复点击重播；暂停可用，初始系统动态偏好及共用数据保留"
+    }
+  ],
+  "previousVerification": {
+    "sourceMatchesManifest": true,
+    "packageMatchesSourceWithOnlyDocumentedAdaptation": true,
+    "inlineScriptsCompiledPerPage": 4,
+    "productRegressionChecks": 10,
+    "bookmarkVmChecks": 8,
+    "browser": {
+      "closeButton": "passed",
+      "collectionAndReturn": "passed",
+      "favoriteSelectedAndUnselected": "passed",
+      "svgCenteringErrorPx": 0,
+      "actionRowBottomGapPx": 50,
+      "mobile320HorizontalOverflow": false,
+      "homepageFilmLabel": "品牌概念宣传片",
+      "pageWarningAndErrorLogs": 0
+    }
+  },
+  "entries": [
+    {
+      "mode": "精进",
+      "path": "index.html#jingjin",
+      "stages": 6
+    },
+    {
+      "mode": "成事",
+      "path": "index.html#chengshi",
+      "stages": 5
+    }
+  ],
+  "chengshiSource": {
+    "path": "设计稿/成事-APP-UI-五阶段-V1.0.html",
+    "bytes": 1993,
+    "sha256": "24417f03a149234d4417e8dadb09693b19d52a021d24a101d2112ef130826504",
+    "kind": "legacy-reader-and-redirect"
+  },
+  "anchorProfiles": {
+    "chengshi": {
+      "theme": "成势",
+      "brand": "精进",
+      "positioning": "一个陪你持续精进的APP",
+      "defaultTheme": "成势",
+      "themes": [
+        "成势",
+        "执力"
+      ],
+      "previewDay": "shared"
+    }
+  },
+  "sharedStorage": {
+    "key": "jingjin-shared-v1",
+    "common": [
+      "records",
+      "collections",
+      "practice days",
+      "experiences",
+      "mindful practice"
+    ],
+    "independent": [
+      "visual themes",
+      "chengshi selected phase"
+    ],
+    "legacyOriginalKeysRetained": true
+  },
+  "webViewAssets": {
+    "jingjin": "startup-assets/on-demand/jingjin-fb946974838508d89c1c.js",
+    "chengshi": "startup-assets/on-demand/chengshi-421030310364985127d1.js"
+  }
+}

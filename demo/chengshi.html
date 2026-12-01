@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>精进APP</title></head><body><p id="jj-legacy-status">正在进入精进 APP 演示…</p><script id="jj-legacy-config" type="application/json">{"canonical":"index.html","profile":"chengshi"}</script><script>(function legacyReader(){
+ const config=JSON.parse(document.getElementById('jj-legacy-config').textContent),canonical=new URL(config.canonical,location.href).href;
+ function snapshot(){const items={};for(let i=0;i<localStorage.length;i++){const key=localStorage.key(i);if(/^(?:jingjin-six-v1-|chengshi-five-v1-)/.test(key)||key==='jingjin-mindful-v1'||key==='chengshi-mindful-v1'){const raw=localStorage.getItem(key);if(raw!==null)items[key]=raw;}}return {source:'legacy:'+location.pathname,items};}
+ if(window.parent===window){
+  try{window.name='jj-legacy-transfer:'+JSON.stringify({canonical,snapshot:snapshot()});location.replace(canonical+'#'+config.profile);}
+  catch(error){document.getElementById('jj-legacy-status').textContent='原有内容暂时无法读取，请重新打开此页。';console.error(error);}
+  return;
+ }
+ window.addEventListener('message',event=>{
+  const data=event.data;if(event.source!==parent||!data||data.channel!=='jj-legacy-local-data'||data.type!=='request'||data.canonical!==canonical||typeof data.nonce!=='string')return;
+  if(location.protocol!=='file:'&&event.origin!==location.origin)return;
+  const target=location.protocol==='file:'?'*':location.origin;
+  try{parent.postMessage({channel:data.channel,type:'items',nonce:data.nonce,items:snapshot().items},target);}
+  catch(error){parent.postMessage({channel:data.channel,type:'error',nonce:data.nonce,message:'原入口的本机内容暂时无法读取，原有内容仍保留。'},target);}
+ });
+ parent.postMessage({channel:'jj-legacy-local-data',type:'ready'},location.protocol==='file:'?'*':location.origin);
+})();</script></body></html>
