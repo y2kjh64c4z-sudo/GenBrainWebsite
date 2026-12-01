@@ -91,9 +91,32 @@
   const encoded=await pendingView,chunks=[];
   for(let offset=0;offset<encoded.length;offset+=262144){const raw=atob(encoded.slice(offset,offset+262144)),bytes=new Uint8Array(raw.length);for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);chunks.push(bytes);}
   const stream=new Blob(chunks).stream().pipeThrough(new DecompressionStream('gzip'));
-  const html=await new Response(stream).text();
+  const companionLayout = `
+    @media (min-width:781px){.page-width{width:min(calc(100% - 96px),1144px)}}
+    @media (min-width:961px){.site-header{padding-inline:max(48px,calc((100% - 1240px) / 2 + 48px))}}
+    @media (min-width:781px) and (max-width:960px){.site-header{padding-inline:24px}}
+  `.trim().replace(/\s+/g, ' ');
+  // The companion page has its own stylesheet inside the embedded frame.
+  const html=(await new Response(stream).text()).replace(
+    /(<iframe id=\\"cpd-page-frame[\s\S]*?)&lt;\/head&gt;/,
+    (_, head) => head + '&lt;style&gt;' + companionLayout + '&lt;/style&gt;&lt;/head&gt;'
+  );
+  const view = html.replace(/(id="demo-brand-open"[^>]*><img src=")[^"]+/, '$1../assets/svg/logo.svg');
   const icon = document.querySelector('link[rel="icon"]').outerHTML;
-  document.open();document.write(html.replace("</head>", icon + "</head>"));document.close();
+  document.open();document.write(view.replace("</head>", icon + "</head>"));document.close();
+  const layoutStyle = document.createElement('style');
+  layoutStyle.textContent = `
+    @media (min-width: 781px) {
+      #jj-six-static { --content-inset: max(48px, calc((100% - 1240px) / 2 + 48px)); }
+      #jj-six-static :is(.demo-headline, .demo-stage-label, .picker, .preview, .demo-value, .demo-details, .demo-footer) {
+        width: calc(100% - var(--content-inset) - var(--content-inset));
+        margin-inline: auto;
+      }
+    }
+    @media (min-width: 961px) {
+      #jj-six-static .demo-header .demo-topline { padding-inline: var(--content-inset); }
+    }`;
+  document.body.append(layoutStyle);
  }catch(error){
   status.textContent=error.message||'本机内容暂时无法读取，请重新打开页面。';
   const retry=document.createElement('button');retry.textContent='重新读取';retry.onclick=()=>location.reload();status.after(retry);
